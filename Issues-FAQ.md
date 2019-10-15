@@ -6,10 +6,11 @@ This page should give some answers to common questions people usually have.
 **Q: How can I mod the game?**  
 
 There are currently two ways of modding the game:
-* The old way. Unpacking the pak files as describe in [this video](https://youtu.be/mw4ft-dIC7c). This is best supported by using the version [1.6.2 of MapSwitcher by rodriada000](https://github.com/rodriada000/SessionMapSwitcher/releases/tag/v1.6.2). If you are actively creating mods yourself, this could be your preferred method. Better do it in an extra installation (just copy the game's folder somewhere else)
 * Recommended way is to use EzPz patch which works without unpacking all of the game's content. As describe in [this video](https://www.youtube.com/watch?v=vQXdg9g0M8Y). This is supported by versions of [MapSwitcher](https://github.com/rodriada000/SessionMapSwitcher/releases) higher than 2.0.
+* The old way. Unpacking the pak files as describe in [this video](https://youtu.be/mw4ft-dIC7c). This is best supported by using the version [2.1.0 of MapSwitcher by rodriada000](https://github.com/rodriada000/SessionMapSwitcher/releases/tag/v2.1.0). If you are actively creating mods yourself, this could be your preferred method. Better do it in an extra installation (just copy the game's folder somewhere else)
+> NOTE: v2.1.0 does not provide a way to unpack the game since the preferred method is patching with EzPz. If you want to unpack the game with map switcher then use [v1.6.2](https://github.com/rodriada000/SessionMapSwitcher/releases/tag/v1.6.2)
 
-If you are not very experienced with UE and Modding I would always recommend to just use [MapSwitcher](https://github.com/rodriada000/SessionMapSwitcher/releases), it will also patch your game with EzPz.
+If you are not very experienced with UE and Modding I would always recommend to just use [MapSwitcher](https://github.com/rodriada000/SessionMapSwitcher/releases/latest), it will also patch your game with EzPz.
   
   
 **Q: My game was unpacked before and now custom assets don't work**  
