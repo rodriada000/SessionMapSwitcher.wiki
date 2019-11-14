@@ -50,4 +50,8 @@ It is a Session bug after the latest Session update, not from the patch. Delete 
 
 It's also an issue when you update the game, but still run the old files with the new .exe
 
+**Q: I imported a map and when I load into the map I just fall through the sky.** 
+
+The file structure of the map was copied incorrectly the Session Content folder. To fix this, choose either the sub-folder or the parent folder of the folder you selected previously when trying to import
+
 **Q: ..** 
