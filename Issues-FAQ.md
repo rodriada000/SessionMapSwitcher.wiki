@@ -32,8 +32,6 @@ Re-patch your game with EzPz by clicking `Patch With EzPz`.
 
 Delete the `agbin` folder which can be found in the same folder as the Mod Manager .exe. Then restart Session Mod Manager and try updating again. 
 
-Re-patch your game with EzPz by clicking `Patch With EzPz`.
-
 ### Q: My game was unpacked before and now custom assets don't work
 
 You should cleanup or reinstall the game. It doesn't work very well and is also bad for performance to try to use EzPz-method with an unpacked game.  
